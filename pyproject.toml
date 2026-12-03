@@ -1,0 +1,6 @@
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+markers = [
+    "integration: live AWS Bedrock and CloudWatch verification tests (requires RUN_AWS_INTEGRATION=1)",
+]
